@@ -9,7 +9,7 @@ I'm **Rahul Sharma**, a Product Manager.
 - 🚀 My favorite product is **YouTube Music**
 
 ## My goal
-I want to use GitHub to **Build small applications & learn**
+I want to use GitHub to **Build & share small applications & learn**
 
 ## Connect with me
 [My LinkedIn](https://www.linkedin.com/in/rsharma-profile)
