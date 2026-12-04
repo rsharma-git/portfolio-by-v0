@@ -271,6 +271,7 @@ export const credentials = {
     "AI for Product Management (Pendo.io)",
     "Gen AI for Product Managers (LinkedIn Learning)",
     "Introduction to GitHub Copilot (Microsoft Learning)",
+    "Introduction to Model Context Protocol (Claude Academy)",
     "Certified Scrum Product Owner (CSPO)",
     "Certified Scrum Master (CSM)",
     "ITIL v3 Foundation (EXIN)",
