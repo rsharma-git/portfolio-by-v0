@@ -16,7 +16,7 @@ export function AdditionalExperience() {
             {additionalExperience.map((a) => (
               <li
                 key={a.company}
-                className="grid grid-cols-1 gap-1 py-3 lg:grid-cols-[22rem_minmax(0,1fr)_auto] lg:items-baseline lg:gap-4"
+                className="grid grid-cols-1 gap-1 py-3 lg:grid-cols-[16rem_minmax(0,1fr)_auto] lg:items-baseline lg:gap-4"
               >
                 <span className="text-sm font-semibold">{a.company}</span>
                 <span className="text-sm text-muted-foreground">{a.role}</span>

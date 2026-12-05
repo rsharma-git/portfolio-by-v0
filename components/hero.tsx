@@ -35,7 +35,7 @@ export function Hero() {
           </Reveal>
 
           <Reveal delay={200}>
-            <p className="mt-6 max-w-2xl text-justify leading-relaxed text-muted-foreground">
+            <p className="mt-6 max-w-2xl text-pretty leading-relaxed text-muted-foreground">
               {profile.summary}
             </p>
           </Reveal>
