@@ -9,7 +9,7 @@ export const profile = {
   email: "message.rsharma@gmail.com",
   linkedin: "https://www.linkedin.com/in/rsharma-profile",
   github: "https://github.com/rsharma-git",
-  resume: "/RahulSharma.pdf",
+  resume: "/RahulSharma-PM.pdf",
   summary:
     "A builder at heart with 12+ years across Product Management and Engineering Program Management, leading Platforms, Software, AI-enabled Experiences, and Self-Serve Systems. I've delivered 0-to-1 capabilities that improve reliability, productivity, and user experience in complex enterprise environments - from Developer Platforms and AI-powered Search to co-founding WatchAI for watch enthusiasts.",
   positioning:
@@ -223,7 +223,7 @@ export const experiences: Experience[] = [
 ]
 
 export const additionalExperience = [
-  { company: "Apple Inc. (Contract, Fixed-Term via Yoh Inc.)", role: "PM Consultant, Product Platform - Surveys & Strategy Deck", period: "2022 - 2023" },
+  { company: "Apple Inc. (via Yoh Inc., Fixed-Term)", role: "PM Consultant, Product Platform - Surveys & Strategy Deck", period: "2022 - 2023" },
   { company: "Qualcomm Inc.", role: "Lead Software Quality Engineer & Scrum Master - Software & Infrastructure Apps", period: "2011 - 2014 (3 Years)" },
   { company: "Tata Consultancy Services", role: "Senior Software Quality Engineer - Infrastructure, Apps & Retail POS", period: "2007 - 2010 (2.5 Years)" },
   { company: "Quark Software Inc.", role: "Software Quality Engineer - Design, Publishing & Content Automation Suite", period: "2005 - 2007 (2.5 Years)" },
@@ -266,8 +266,8 @@ export const skillGroups = [
     items: ["AWS", "GCP", "OpenStack", "Kubernetes", "Databricks", "Kafka", "Mesos", "AWS OpenSearch", "AWS Bedrock"],
   },
   {
-    title: "AI / ML",
-    items: ["LLMs (Mistral, Claude, GPT, Gemini)", "MCP", "Agents / Agentic AI", "RAG", "Embeddings", "Vector DB", "ARIMA", "NLP", "LangChain"],
+    title: "AI/ML",
+    items: ["LLMs (Mistral, Claude, GPT, Gemini)", "MCP", "Agents / Agentic AI", "RAG", "Embeddings", "Vector DB", "Arima", "NLP", "Langchain"],
   },
   {
     title: "AI & Design Tools",

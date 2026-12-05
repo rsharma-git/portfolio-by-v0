@@ -55,7 +55,7 @@ export function Hero() {
                 size="lg"
                 nativeButton={false}
                 className="h-11 gap-2 whitespace-nowrap rounded-full bg-butter px-5 text-sm font-medium text-butter-foreground transition-colors hover:bg-butter/85"
-                render={<a href={profile.resume} download="RahulSharma.pdf" />}
+                render={<a href={profile.resume} download="RahulSharma-PM.pdf" />}
               >
                 <Download className="size-4" />
                 Download Resume
