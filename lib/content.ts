@@ -1,8 +1,8 @@
 export const profile = {
   name: "Rahul Sharma",
   title: "Product Manager",
-  headline: "Product Manager (10+ yrs) - Developer Experience, Platforms & Search",
-  focus: "AI-enabled Platforms · Developer Experience · Search & Conversations (NLP)",
+  headline: "Product Manager | AI-enabled Experiences, Platforms & Builder Infrastructure",
+  focus: "Platforms · Software · AI-enabled Experiences · Builder Infrastructure",
   pedigree: "ex PayPal · JPMorgan Chase · Workday · Intuit",
   school: "Carnegie Mellon Alum",
   location: "Santa Clara County, CA",
@@ -11,16 +11,16 @@ export const profile = {
   github: "https://github.com/rsharma-git",
   resume: "/RahulSharma.pdf",
   summary:
-    "I turn complex Software and Platforms into paved paths - the kind that let Engineers Onboard, Build, Test, and Ship with less friction. Over 10+ years as a Product Manager - and years before that as a Software Quality Engineer, breaking and hardening products from the inside out - I've built everything from 0-to-1 Developer Experience (DevEx) tooling and AI-enabled Platforms inside PayPal, JPMorgan Chase, and Workday, to co-founding my own bootstrapped Startup from a blank slate. Whether the canvas is an Enterprise Platform serving 50,000 Engineers or a zero-user idea sketched on a whiteboard, I bring the same instinct: turn ambiguity into a working product, then let the data tell me what to build next.",
+    "A builder at heart with 12+ years across Product Management and Engineering Program Management, leading Platforms, Software, AI-enabled Experiences, and Self-Serve Systems. I've delivered 0-to-1 capabilities that improve reliability, productivity, and user experience in complex enterprise environments - from Developer Platforms and AI-powered Search to co-founding WatchAI for watch enthusiasts.",
   positioning:
-    "Took a deliberate pause to reflect, travel, and upskill in Agentic AI & Model Context Protocol (MCP) - now starting to explore PM opportunities in AI-enabled Platforms, Developer Experience, or Search.",
+    "Following the conclusion of a fixed-term engagement, I took a planned career pause to recharge, travel, and deepen hands-on familiarity with Agentic AI and Model Context Protocol (MCP). I'm now focused on long-term Product Management opportunities across Platforms, Software, AI-enabled Systems, or Responsible AI.",
   about: {
     intro:
-      "A builder at heart - of meaningful experiences and high-performing teams. Across nearly two decades spanning Product Management, Engineering Program Management, and Quality Engineering, I've led AI-enabled Platform initiatives at PayPal, JPMorgan Chase, and Workday, and co-founded a Stealth Startup from scratch - focused on Self-Serve & Extensible Experiences, Developer Tools & Productivity, Search & Conversations (NLP), and Enterprise Operations. A background in Software Quality Engineering gives me a rare lens on how products get built, broken, and made robust - and founding a startup taught me how to build that same rigor with nothing but conviction and a whiteboard.",
+      "A builder at heart - of meaningful experiences and high-performing teams. Across nearly two decades spanning Product Management, Engineering Program Management, and Quality Engineering, I've worked on Platforms, Software, AI-enabled Experiences, and Self-Serve Systems at PayPal, JPMorgan Chase, Workday, Intuit, and a bootstrapped startup. My background in Software Quality Engineering gives me a distinct lens on how products get built, broken, and made robust.",
     bullets: [
-      "Enterprise Scale - Shipped 0-to-1 Platform capabilities across the Software Delivery Lifecycle (Source Code Management, Build, Test, Release, Deploy) - embedding automated Code Scanning, CI/CD, and Release Readiness gates for a 5,000-Engineer Org across PayPal brands.",
-      "0-to-1 AI Execution - Launched and scaled a Gen-AI Search and Multi-RAG Conversational Platform to ~50,000 Engineers at JPMC.",
-      "Measurable ROI - Drove ~12-22% measured gains in Developer Productivity, Information Discovery, Search Relevancy, and Satisfaction, while averting a ~$2.5M USD regulatory penalty.",
+      "AI Execution & Specialized Markets - Scaled Gen-AI Search & Conversations from beta to GA at JPMorgan Chase, improving Search Relevancy & Accuracy by ~22%. Co-founded WatchAI, an AI-enabled horology platform unifying marketplace, editorial content, and community engagement.",
+      "API-first Integrations, Cloud Infrastructure & Data Center Hardware Planning - Transitioned script-based integrations to an API-first ML-Ops Platform at Workday and led four Cisco teams building hybrid and multi-cloud asset migration tooling.",
+      "Enterprise Developer (Builder) Platforms - Delivered simplified paved paths for thousands of Developers across PayPal brands, JPMorgan Chase, Intuit, and Apple, and evaluated AI across Code, Test, Review, Observability, Search, and Support.",
     ],
     closing:
       "Whether it's defining Product Strategy, scaling Self-Serve Platforms, or bringing order to messy systems, I lead with curiosity, clarity, and care. As a Carnegie Mellon graduate, I thrive at the intersection of technology and human experience - with a lasting passion for simplifying complexity and building products users love.",
@@ -110,6 +110,18 @@ export const targetRoles: TargetRole[] = [
     companies: ["Yelp", "Google", "Microsoft", "LangChain"],
     tone: "blush",
   },
+  {
+    title: "Software Product Management",
+    blurb: "Software and self-serve experiences that improve reliability, productivity, and user experience.",
+    companies: [],
+    tone: "sky",
+  },
+  {
+    title: "Responsible AI",
+    blurb: "Product opportunities in AI-enabled systems and responsible AI.",
+    companies: [],
+    tone: "mint",
+  },
 ]
 
 export type Experience = {
@@ -125,21 +137,21 @@ export type Experience = {
 export const experiences: Experience[] = [
   {
     company: "Intuit Inc. (via Magnit Global)",
-    role: "Staff Product Manager - Platforms & Developer Experience",
+    role: "Staff Product Manager (PgM III) - Platforms & AI for Dev Acceleration",
     period: "2025 - 2026",
     meta: "Contract · 6 Months, Fixed-Term",
     summary:
-      "Drove Platform & Dev Tools Strategy and Change Management initiatives in partnership with Platform Leadership - advancing Developer Productivity, PDLC Efficiency, Time-to-Market, and Platform Governance at scale.",
+      "Drove Platform Strategy and Change Management initiatives in partnership with Platform Leadership - advancing Developer Productivity, PDLC Efficiency, Time-to-Market, and Platform Governance at scale.",
     highlights: [
       "AI Assistant (Agentic) - Defined requirements and led workflow design for an Agentic AI Conversational Support Assistant, leveraging Root Cause Analysis (RCA) data for LLM Reinforcement training and Assistant Skill enhancement - enabling ~5% improvement in Developer Productivity and ~7% in Support Response SLAs, in early pilot trials.",
-      "SDLC, Time-to-Market & Developer Productivity - Championed Developer Productivity visibility through DORA metrics and Dev Tools Health Dashboards across Code, Test, Review and CI/CD workflows, supporting Shift-Left, Engineering Velocity, and Time-to-Market goals. Helped establish annual Secure Coding Compliance enforcement via GitHub access controls.",
-      "PDLC Standards & Governance - Drove Jira Cloud Platform Governance across 2,000+ Workspaces, standardizing Workflows, Work Types, and Configurations with 100% Compliance. Initiated and authored PRDs for Automated AppSec Vulnerability Attributions to Code Owners via Jira and for VoC Planning enhancements.",
+      "Platform Measurement & Compliance - Championed Developer Productivity and Platform Health visibility through DORA metrics and Platform Stability Dashboards, supporting Engineering Velocity and Time-to-Market goals. Helped establish annual Secure Coding Compliance enforcement via access controls.",
+      "Workflow Platform Optimization - Drove Jira Cloud Platform Governance across 2,000+ Workspaces, standardizing Workflows, Work Types, and Configurations with 100% Compliance. Initiated and authored PRDs for Automated Tech Debt Attribution to Code Owners via Jira Workflows and VoC Planning enhancements.",
     ],
     tags: ["Agentic AI", "DORA", "Developer Productivity", "PDLC"],
   },
   {
     company: "Stealth Startup (Bootstrapped)",
-    role: "Founding Product Manager - Horology, Community & Marketplace Platform",
+    role: "Founding Product Manager - AI-assisted Horology, Community & Marketplace",
     period: "2024 - 2025",
     meta: "~1 Year",
     summary:
@@ -151,11 +163,11 @@ export const experiences: Experience[] = [
   },
   {
     company: "JPMorganChase & Co.",
-    role: "Staff Product Manager - AI-powered Developer Experience, Search & Conversations (NLP)",
+    role: "Staff Product Manager (VP) - AI-powered Platforms, Search & Conversations (NLP)",
     period: "2023 - 2024",
     meta: "~1 Year",
     summary:
-      "Led Product Strategy and end-to-end delivery for JPMC's AI-powered Search, Conversations (NLP), Developer Portal & Dev Tools - scaling Conversational Search to ~50,000 users and evaluating AI Developer Tooling, including GitHub Copilot, to accelerate Developer Productivity across code, test, review, and observability.",
+      "Led Product Strategy and end-to-end delivery for JPMC's AI-powered Search and Conversational Platform in the Developer Portal - scaling to ~50,000 developers and evaluating AI Tooling to accelerate Productivity across the Software Lifecycle.",
     highlights: [
       "Launched 0-to-1 Gen-AI Search & Conversations experience from Beta (1,000 users) to GA (~50,000) - delivering Semantic, In-Context & Conversational Search with Multi-RAG Ranking, Session Memory, and Compliance Guardrails (Mistral 7B, AWS OpenSearch, 26+ sources).",
       "Improved Information Discovery times by ~12%, Search Relevancy by ~22%, and User CSAT by ~15% - reducing cognitive load and friction for Users, with the platform architected to scale to enterprise-wide search and knowledge discovery.",
@@ -166,7 +178,7 @@ export const experiences: Experience[] = [
   },
   {
     company: "Workday Inc.",
-    role: "Senior Product Manager - ML-Ops Platforms, Integrations & Developer Experience",
+    role: "Senior Product Manager - ML-Ops & Integration Platforms",
     period: "2021 - 2022",
     meta: "1.5+ Years",
     summary:
@@ -174,13 +186,13 @@ export const experiences: Experience[] = [
     highlights: [
       "Drove ~$50K in Quarterly Operational Savings and ~15% Reduction in Operational Cycle Time - by transitioning clients to an API-driven ML-Ops Platform delivering demand forecasting, capacity optimization, and data governance.",
       "Delivered API Integrations and Dashboards for three user groups - Internal Operations (rack optimization), Hardware Planning (COVID-era demand forecasting), and External B2B Operators (data security & movement tracking).",
-      "Championed API-first Platform & DevEx Strategy, Data-driven Roadmaps & Product Practices (RICE / ICE / MoSCoW Prioritization, CABs, VoC) and mentored early-career Product Owners & PMs.",
+      "Championed API-first Platform Strategy, Data-driven Roadmaps & Product Practices (RICE / ICE / MoSCoW Prioritization, CABs, VoC) and mentored early-career Product Owners & PMs.",
     ],
     tags: ["ML-Ops", "API-first", "ARIMA", "B2B"],
   },
   {
     company: "PayPal Inc.",
-    role: "Senior Product Manager - Developer Productivity Platforms & Tools",
+    role: "Senior Product Manager - Platforms & SDLC Dev Experience",
     period: "2016 - 2021",
     meta: "5.5 Years",
     summary:
@@ -197,7 +209,7 @@ export const experiences: Experience[] = [
   },
   {
     company: "Cisco Systems Inc. (via GSSR Inc.)",
-    role: "Engineering Program Manager & Scrum Master - Cloud PaaS",
+    role: "Engineering Program Manager - Cloud Platforms & PaaS",
     period: "2014 - 2015",
     meta: "Contract · 1.5 Years, Fixed-Term",
     summary:
@@ -211,17 +223,17 @@ export const experiences: Experience[] = [
 ]
 
 export const additionalExperience = [
-  { company: "Apple Inc. (Contract, Fixed-Term via Yoh Inc.)", role: "PM Consultant, Developer Experience - Surveys & Strategy Deck", period: "2022 - 2023" },
+  { company: "Apple Inc. (Contract, Fixed-Term via Yoh Inc.)", role: "PM Consultant, Product Platform - Surveys & Strategy Deck", period: "2022 - 2023" },
   { company: "Qualcomm Inc.", role: "Lead Software Quality Engineer & Scrum Master - Software & Infrastructure Apps", period: "2011 - 2014 (3 Years)" },
   { company: "Tata Consultancy Services", role: "Senior Software Quality Engineer - Infrastructure, Apps & Retail POS", period: "2007 - 2010 (2.5 Years)" },
   { company: "Quark Software Inc.", role: "Software Quality Engineer - Design, Publishing & Content Automation Suite", period: "2005 - 2007 (2.5 Years)" },
 ]
 
 export const competencies = [
-  "Product & Platform Strategy",
-  "Developer Experience (DevEx)",
-  "Developer Productivity & SDLC (CI/CD)",
-  "AI-powered Search & Product Development (LLMs, RAG, Agentic AI)",
+  "Platform & Product Strategy",
+  "Software Product Management",
+  "Developer & Internal Tooling",
+  "AI-powered Product Development (LLMs, RAG, Agentic AI)",
   "0-to-1 Product Launches",
   "Platform Adoption & Internal GTM",
   "Cross-Functional Leadership",
@@ -247,7 +259,7 @@ export const skillGroups = [
   },
   {
     title: "Developer Platforms & Tools",
-    items: ["Backstage.io", "Compass", "Port.io", "GitHub", "Bitbucket", "Jenkins", "TeamCity", "ArgoCD", "Docker", "Postman", "Swagger", "JFrog", "Gradle", "Maven", "Ansible", "REST APIs"],
+    items: ["Backstage.io", "Compass", "Port.io", "GitHub", "Bitbucket", "Jenkins", "TeamCity", "ArgoCD", "Docker", "Postman", "Swagger", "JFrog", "Gradle", "Maven", "Ansible", "Sonar (SonarQube, SonarLint)", "REST APIs"],
   },
   {
     title: "Cloud & Infrastructure",

@@ -20,9 +20,8 @@ export function TargetRoles() {
             Roles I&apos;m <span className="italic text-accent">targeting</span>
           </h2>
           <p className="mt-4 max-w-4xl leading-relaxed text-muted-foreground">
-            Senior, Staff, and Principal Product Management roles where platform
-            depth and AI product sense compound. A few of the teams I&apos;m
-            actively pursuing:
+            Long-term Product Management opportunities across Platforms,
+            Software, AI-enabled Systems, and Responsible AI.
           </p>
         </Reveal>
 

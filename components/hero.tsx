@@ -28,10 +28,9 @@ export function Hero() {
           <Reveal delay={140}>
             <p className="mt-5 max-w-2xl text-pretty text-xl leading-relaxed text-foreground md:text-2xl md:leading-relaxed">
               Product Manager building{" "}
-              <span className="font-serif italic text-accent">AI-enabled Platforms</span>,
-              Developer Experience, and{" "}
-              <span className="font-serif italic text-accent">Search &amp; Conversational</span>{" "}
-              products.
+              <span className="font-serif italic text-accent">AI-enabled Experiences</span>,{" "}
+              Platforms, Software, and{" "}
+              <span className="font-serif italic text-accent">Builder Infrastructure</span>.
             </p>
           </Reveal>
 

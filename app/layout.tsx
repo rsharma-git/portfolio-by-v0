@@ -15,14 +15,14 @@ const instrumentSerif = Instrument_Serif({
 })
 
 export const metadata: Metadata = {
-  title: 'Rahul Sharma - Product Manager | AI Platforms, DevEx, Search',
+  title: 'Rahul Sharma - Product Manager | AI Experiences, Platforms & Builder Infrastructure',
   description:
-    'Rahul Sharma is a Product Manager with 10+ years building AI-enabled platforms, developer experience, and search & conversational (NLP) products at PayPal, JPMorganChase, Workday, and Intuit.',
+    'Rahul Sharma is a Product Manager with 12+ years across product and engineering program management, building platforms, software, AI-enabled experiences, and self-serve systems.',
   generator: 'v0.app',
   openGraph: {
     title: 'Rahul Sharma - Product Manager',
     description:
-      'AI-enabled Platforms, Developer Experience, and Search & Conversations (NLP). 10+ years driving 0-to-1 products with measurable impact.',
+      'AI-enabled Experiences, Platforms, Software, and Builder Infrastructure. 12+ years driving 0-to-1 products with measurable impact.',
     type: 'website',
   },
 }
