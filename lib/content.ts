@@ -8,6 +8,7 @@ export const profile = {
   location: "Santa Clara County, CA",
   email: "message.rsharma@gmail.com",
   linkedin: "https://www.linkedin.com/in/rsharma-profile",
+  github: "https://github.com/rsharma-git",
   resume: "/RahulSharma.pdf",
   summary:
     "I turn complex Software and Platforms into paved paths - the kind that let Engineers Onboard, Build, Test, and Ship with less friction. Over 10+ years as a Product Manager - and years before that as a Software Quality Engineer, breaking and hardening products from the inside out - I've built everything from 0-to-1 Developer Experience (DevEx) tooling and AI-enabled Platforms inside PayPal, JPMorgan Chase, and Workday, to co-founding my own bootstrapped Startup from a blank slate. Whether the canvas is an Enterprise Platform serving 50,000 Engineers or a zero-user idea sketched on a whiteboard, I bring the same instinct: turn ambiguity into a working product, then let the data tell me what to build next.",
@@ -268,10 +269,11 @@ export const credentials = {
     { school: "University of Mumbai (Maharashtra, INDIA)", degree: "Bachelor of Engineering (BEng), Computer Engineering" },
   ],
   certifications: [
+    "Introduction to Model Context Protocol (Claude Academy)",
+    "Building effective Human-Agent Teams (Claude Academy)",
     "AI for Product Management (Pendo.io)",
     "Gen AI for Product Managers (LinkedIn Learning)",
     "Introduction to GitHub Copilot (Microsoft Learning)",
-    "Introduction to Model Context Protocol (Claude Academy)",
     "Certified Scrum Product Owner (CSPO)",
     "Certified Scrum Master (CSM)",
     "ITIL v3 Foundation (EXIN)",
