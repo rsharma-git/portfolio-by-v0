@@ -11,7 +11,7 @@ export const profile = {
   github: "https://github.com/rsharma-git",
   resume: "/RahulSharma-PM.pdf",
   summary:
-    "I build software and platforms that make complex work simpler. Across 12+ years in Product Management and Engineering Program Management, I've led 0-to-1 Developer Platforms, AI-powered Search, and Self-Serve experiences in enterprise environments - and co-founded WatchAI, an AI-enabled platform for watch enthusiasts. I focus on improving reliability, productivity, and the experiences people use every day.",
+    "I turn complex product challenges into useful software and platforms. Over 12+ years in Product and Engineering Program Management, I've led 0-to-1 initiatives ranging from Developer Platforms serving 5,000+ engineers at PayPal to AI-powered Search reaching ~50,000 developers at JPMorgan Chase. As co-founder of WatchAI, I also brought an AI-enabled experience for watch enthusiasts from research to MVP.",
   positioning:
     "Following the conclusion of a fixed-term engagement, I took a planned career pause to recharge, travel, and deepen hands-on familiarity with Agentic AI and Model Context Protocol (MCP). I'm now focused on long-term Product Management opportunities across Platforms, Software, AI-enabled Systems, or Responsible AI.",
   about: {
