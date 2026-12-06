@@ -11,7 +11,7 @@ export const profile = {
   github: "https://github.com/rsharma-git",
   resume: "/RahulSharma-PM.pdf",
   summary:
-    "I build software and platforms that make complex work simpler. As a product leader, I turn user needs and technical complexity into strategy and execution - spanning Developer Experience, Self-Serve Platforms, API-first Integrations, and AI-powered Search & Conversations. I've led enterprise initiatives at PayPal, JPMorgan Chase, Workday, and Intuit, and co-founded WatchAI, an AI-enabled platform for watch enthusiasts.",
+    "A builder at heart, I lead product strategy and delivery for software, platforms, and AI-enabled experiences. My work spans Developer Experience and Self-Serve Platforms, API-first Integrations and Cloud Infrastructure, and AI-powered Search & Conversations. Across enterprise roles at PayPal, JPMorgan Chase, Workday, and Intuit - and as co-founder of WatchAI - I partner with Engineering, UX, and Data Science to define priorities, shape roadmaps, and bring products from discovery to delivery.",
   positioning:
     "Following the conclusion of a fixed-term engagement, I took a planned career pause to recharge, travel, and deepen hands-on familiarity with Agentic AI and Model Context Protocol (MCP). I'm now focused on long-term Product Management opportunities across Platforms, Software, AI-enabled Systems, or Responsible AI.",
   about: {
