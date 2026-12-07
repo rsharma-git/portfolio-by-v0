@@ -31,11 +31,11 @@ export function ContactFooter() {
         </Reveal>
 
         <Reveal delay={120}>
-          <div className="mt-8 flex flex-wrap items-center gap-3">
+          <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <Button
               size="lg"
               nativeButton={false}
-              className="h-11 gap-2 whitespace-nowrap rounded-full bg-mint px-5 text-sm font-medium text-mint-foreground transition-colors hover:bg-mint/85"
+              className="h-11 w-full gap-2 whitespace-nowrap rounded-full sm:w-auto bg-mint px-5 text-sm font-medium text-mint-foreground transition-colors hover:bg-mint/85"
               render={<a href={`mailto:${profile.email}`} />}
             >
               <Mail className="size-4" />
@@ -44,7 +44,7 @@ export function ContactFooter() {
             <Button
               size="lg"
               nativeButton={false}
-              className="h-11 gap-2 whitespace-nowrap rounded-full bg-sky px-5 text-sm font-medium text-sky-foreground transition-colors hover:bg-sky/85"
+              className="h-11 w-full gap-2 whitespace-nowrap rounded-full sm:w-auto bg-sky px-5 text-sm font-medium text-sky-foreground transition-colors hover:bg-sky/85"
               render={<a href={profile.linkedin} target="_blank" rel="noopener noreferrer" />}
             >
               LinkedIn
@@ -53,8 +53,8 @@ export function ContactFooter() {
             <Button
               size="lg"
               nativeButton={false}
-              className="h-11 gap-2 whitespace-nowrap rounded-full bg-butter px-5 text-sm font-medium text-butter-foreground transition-colors hover:bg-butter/85"
-              render={<a href={profile.resume} download="RahulSharma.pdf" />}
+              className="h-11 w-full gap-2 whitespace-nowrap rounded-full sm:w-auto bg-butter px-5 text-sm font-medium text-butter-foreground transition-colors hover:bg-butter/85"
+              render={<a href={profile.resume} download="RahulSharma-PM.pdf" />}
             >
               <Download className="size-4" />
               Resume
