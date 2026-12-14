@@ -74,7 +74,7 @@ export function SiteNav() {
             size="sm"
             nativeButton={false}
             className="hidden h-9 items-center gap-1.5 whitespace-nowrap rounded-full bg-butter px-4 text-sm font-medium text-butter-foreground hover:bg-butter/85 sm:inline-flex"
-            render={<a href={profile.resume} download="RahulSharma-PM.pdf" />}
+            render={<a href={profile.resume} download="RSharma-PM.pdf" />}
           >
             <Download className="size-4" />
             Resume
@@ -122,7 +122,7 @@ export function SiteNav() {
             <div className="mt-3 flex gap-2 border-t border-border pt-3">
               <a
                 href={profile.resume}
-                download="RahulSharma-PM.pdf"
+                download="RSharma-PM.pdf"
                 className="flex h-9 flex-1 items-center justify-center gap-1.5 rounded-full bg-butter text-sm font-medium text-butter-foreground"
               >
                 <Download className="size-4" />

@@ -9,7 +9,7 @@ export const profile = {
   email: "message.rsharma@gmail.com",
   linkedin: "https://www.linkedin.com/in/rsharma-profile",
   github: "https://github.com/rsharma-git",
-  resume: "/RahulSharma-PM.pdf",
+  resume: "/RSharma-PM.pdf",
   summary:
     "A builder at heart, I lead product strategy and delivery for software, platforms, and AI-enabled experiences. My work spans Developer Experience and Self-Serve Platforms, API-first Integrations and Cloud Infrastructure, and AI-powered Search & Conversations. Across enterprise roles at PayPal, JPMorgan Chase, Workday, and Intuit - and as co-founder of WatchAI - I partner with Engineering, UX, and Data Science to define priorities, shape roadmaps, and bring products from discovery to delivery.",
   positioning:

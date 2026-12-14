@@ -54,7 +54,7 @@ export function ContactFooter() {
               size="lg"
               nativeButton={false}
               className="h-11 w-full gap-2 whitespace-nowrap rounded-full sm:w-auto bg-butter px-5 text-sm font-medium text-butter-foreground transition-colors hover:bg-butter/85"
-              render={<a href={profile.resume} download="RahulSharma-PM.pdf" />}
+              render={<a href={profile.resume} download="RSharma-PM.pdf" />}
             >
               <Download className="size-4" />
               Resume
