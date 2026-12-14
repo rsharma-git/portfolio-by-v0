@@ -20,7 +20,7 @@ export const profile = {
     bullets: [
       "AI Execution & Specialized Markets - Scaled Gen-AI Search & Conversations from beta to GA at JPMorgan Chase, improving Search Relevancy & Accuracy by ~22%. Co-founded WatchAI, an AI-enabled horology platform unifying marketplace, editorial content, and community engagement.",
       "API-first Integrations, Cloud Infrastructure & Data Center Hardware Planning - Transitioned script-based integrations to an API-first ML-Ops Platform at Workday and led four Cisco teams building hybrid and multi-cloud asset migration tooling.",
-      "Enterprise Developer (Builder) Platforms - Delivered simplified paved paths for thousands of Developers across PayPal brands, JPMorgan Chase, Intuit, and Apple, and evaluated AI across Code, Test, Review, Observability, Search, and Support.",
+      "Enterprise Developer (Builder) Platforms - Delivered simplified paved paths for thousands of Developers across PayPal brands, JPMorgan Chase, and Intuit, and evaluated AI across Code, Test, Review, Observability, Search, and Support.",
     ],
     closing:
       "Whether it's defining Product Strategy, scaling Self-Serve Platforms, or bringing order to messy systems, I lead with curiosity, clarity, and care. As a Carnegie Mellon graduate, I thrive at the intersection of technology and human experience - with a lasting passion for simplifying complexity and building products users love.",
@@ -89,7 +89,7 @@ export const targetRoles: TargetRole[] = [
   {
     title: "Developer Experience & Productivity",
     blurb: "Platforms & Tools to enhance Developer Experience, improve SDLC Velocity, and support a Shift-Left mindset - leading to faster Time-To-Market and higher-quality product features.",
-    companies: ["GitHub", "Anthropic", "Apple", "HPE", "Netflix"],
+    companies: ["GitHub", "Anthropic", "HPE", "Netflix"],
     tone: "mint",
   },
   {
@@ -223,7 +223,6 @@ export const experiences: Experience[] = [
 ]
 
 export const additionalExperience = [
-  { company: "Apple Inc. (via Yoh Inc., Fixed-Term)", role: "PM Consultant, Product Platform - Surveys & Strategy Deck", period: "2022 - 2023" },
   { company: "Qualcomm Inc.", role: "Lead Software Quality Engineer & Scrum Master - Software & Infrastructure Apps", period: "2011 - 2014 (3 Years)" },
   { company: "Tata Consultancy Services", role: "Senior Software Quality Engineer - Infrastructure, Apps & Retail POS", period: "2007 - 2010 (2.5 Years)" },
   { company: "Quark Software Inc.", role: "Software Quality Engineer - Design, Publishing & Content Automation Suite", period: "2005 - 2007 (2.5 Years)" },
