@@ -1,4 +1,4 @@
-# Rahul Sharma — Product Management Portfolio
+# Rahul Sharma - Product Management Portfolio
 
 **Live Site:** [v0-rahulsharma.vercel.app](https://v0-rahulsharma.vercel.app)  
 **GitHub Profile:** [@rsharma-git](https://github.com/rsharma-git)  
