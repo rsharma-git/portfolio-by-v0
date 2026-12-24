@@ -14,8 +14,8 @@ Source code for my interactive Product Management portfolio showcasing 10+ years
 ## What's Inside
 * **Measurable Impact Highlights:** Key outcomes across Platforms, Developer Velocity, Search Relevancy (`+22%`), Regulatory Readiness (`$2.5M` Penalty averted), and Operational Efficiency.
 * **Perspectives & Case Studies:**
-  * *DevOps, Productivity & Shift Left* — Developer Productivity Platforms & Tools @ **PayPal**
-  * *AI-powered Search & Conversations (NLP)* — Multi-RAG Developer Portal Search & Agentic Support Experiences @ **JPMorgan Chase** • [Live Interactive Prototype](https://ai-devhub-search-convos.vercel.app/)
+  * *DevOps, Productivity & Shift Left* - Developer Productivity Platforms & Tools @ **PayPal**
+  * *AI-powered Search & Conversations (NLP)* - Multi-RAG Developer Portal Search & Agentic Support Experiences @ **JPMorgan Chase** • [Live Interactive Prototype](https://ai-devhub-search-convos.vercel.app/)
 * **Experience & Capabilities:** Full Career Timeline, Target PM Focus Areas, Technical Stack, and Downloadable Resume.
 
 ---
